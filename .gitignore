@@ -1,0 +1,14 @@
+
+.env
+.env.*
+!.env.example
+
+# Dependencias y builds
+node_modules
+dist
+
+# Datos de personas: NUNCA subir
+data/
+
+# Sistema
+.DS_Store
